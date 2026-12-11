@@ -1,2 +1,2 @@
 # ImgTool47
-ImgTool47 is a program for changing image formats and resolutions.
+ImgTool47 is a program on C# windows forms for changing image formats and resolutions.
